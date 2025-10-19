@@ -16,6 +16,7 @@
 	--color-secondary: #c4d5cf;
 	--color-tertiary: #dcebe6;
 	--color-accent: #dbd9bd;
+	--color-brand: #467f6c;
 }
 
 html {
@@ -32,11 +33,11 @@ html {
 }
 
 .btn-primary {
-	@apply w-fit flex gap-2 bg-foreground text-background dark:bg-foreground-dark dark:text-background-dark px-5 py-3 md:px-4 md:py-2 rounded-lg items-center mt-4 hover:opacity-75 transition-opacity;
+	@apply w-fit flex gap-2 bg-foreground text-background px-5 py-3 md:px-4 md:py-2 rounded-lg items-center hover:opacity-75 transition-opacity;
 }
 
 .btn-secondary {
-	@apply w-fit flex gap-2 bg-foreground/10 text-foreground dark:bg-foreground-dark/10 dark:text-foreground-dark px-5 py-3 md:px-4 md:py-2 rounded-lg items-center mt-4 hover:opacity-75 transition-opacity;
+	@apply w-fit flex gap-2 bg-foreground/10 text-foreground px-5 py-3 md:px-4 md:py-2 rounded-lg items-center hover:opacity-75 transition-opacity;
 }
 
 .section-title {

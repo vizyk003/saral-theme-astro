@@ -6,45 +6,82 @@ const services = [
 	{
 		name: 'Masszázs',
 		icon: '/icons/body-massage-1.webp',
-		description: 'A svéd-és wellness masszázs fogásait alkalmazva, fizikai közérzetjavító szolgáltatást nyújtunk gyógymasszőri szakértelemmel. A kezelés elején megbeszéljük az esetleges problémás testtájakat és a kívánt intenzitást. Így szerint alkalmazhatunk szilikon köpölyt kiegészítő kezelésként.'
+		description: 'A svéd és wellness masszázs fogásait alkalmazva, fizikai közérzetjavító szolgáltatást nyújtunk gyógymasszőri szakértelemmel. A kezelés elején megbeszéljük az esetleges problémás testtájakat és a kívánt intenzitást, majd személyre szabott kezelést biztosítunk a teljes felfrissüléshez. Kezeljük a feszült izmokat és segítünk a stressz oldásában.',
+		price: '12,000 Ft-tól'
 	},
 	{
 		name: 'Cellulitmasszázs/köpölyözés',
 		icon: '/icons/cupping-1.webp',
-		description: 'Bőrfeszesítő kezelés, mely a megfelelő odafigyelés mellett, kiválóan felveszi a harcot a narancsbőrrel.'
+		description: 'Speciális kezelés a narancsbőr és cellulitis csökkentésére, mely javítja a bőr szerkezetét és rugalmasságát. A köpölyözéssel fokozzuk a vérkeringést és nyirokáramlást, elősegítve a méregtelenítést. Rendszeres kezelésekkel látható eredmények érhetők el a bőr kinézetében és feszességében.',
+		price: '14,000 Ft-tól'
 	},
 	{
 		name: 'Kismama masszázs',
 		icon: '/icons/pregnant-1.webp',
-		description: 'A svéd-és wellness masszázs fogásait alkalmazva, fizikai közérzetjavító szolgáltatást nyújtunk gyógymasszőri szakértelemmel. A kezelés elején megbeszéljük az esetleges problémás testtájakat és a kívánt intenzitást. Így szerint alkalmazhatunk szilikon köpölyt kiegészítő kezelésként.'
+		description: 'Kifejezetten terhes anyukák számára fejlesztett, biztonságos és gyengéd kezelés. Enyhíti a hátfájást, csökkenti a duzzanatokat és segít az izmok ellazításában. Különleges pozícionálással és technikákkal biztosítjuk a kényelmet és biztonságot minden trimeszterben. A kezelés előtt mindig egyeztetünk az esetleges ellenjavallatokról.',
+		price: '13,000 Ft-tól'
 	},
 	{
 		name: 'Nyirokmasszázs',
 		icon: '/icons/lymphatic-massage.webp',
-		description: 'Bőrfeszesítő kezelés, mely a megfelelő odafigyelés mellett, kiválóan felveszi a harcot a narancsbőrrel.'
+		description: 'Gyengéd, ritmikus mozdulatokkal serkentjük a nyirokrendszer működését, elősegítve a szervezet méregtelenítését. Hatékonyan csökkenti a duzzanatokat, javítja az immunrendszert és segít a folyadékvisszatartás problémájának kezelésében. Különösen ajánlott műtétek után vagy krónikus duzzanatok esetén.',
+		price: '15,000 Ft-tól'
+	}
+]
+
+const teamMembers = [
+	{
+		name: 'Bianka',
+		image: '/avatars/Bianka.webp',
+		specialty: 'Svéd masszázs specialista',
+		description: 'Több mint 8 éves tapasztalattal rendelkezik a klasszikus masszázs területén.'
+	},
+	{
+		name: 'Adrienn',
+		image: '/avatars/Adrienn.webp',
+		specialty: 'Kismama masszázs szakértő',
+		description: 'Különleges képzettséggel rendelkezik a kismama masszázs technikák alkalmazásában.'
+	},
+	{
+		name: 'Nóra',
+		image: '/avatars/Nora.webp',
+		specialty: 'Nyirokmasszázs terapeuta',
+		description: 'Gyógymasszőr végzettséggel rendelkezik, a nyirokmasszázs mestere.'
+	},
+	{
+		name: 'Katalin',
+		image: '/avatars/Katalin.webp',
+		specialty: 'Wellness masszőr',
+		description: 'Holisztikus megközelítéssel segíti vendégeit a teljes körű ellazulásban.'
+	},
+	{
+		name: 'Edit',
+		image: '/avatars/Edit.webp',
+		specialty: 'Cellulit kezelés specialista',
+		description: 'Speciális képesítéssel rendelkezik a cellulitmasszázs és köpölyözés terén.'
 	}
 ]
 
 const reviews = [
 	{
-		title: 'Fantasztikus volt!',
-		text: 'Clients can\'t stop praising our beautiful websites demo. The organization and amazing food-conference has everyone talking.',
-		name: 'Sophie Martin'
+		title: 'Csodálatos élmény!',
+		text: 'Régóta kerestem egy igazi szakembert, és végre megtaláltam. A masszázs után teljesen felfrissültem, és a hátfájásom is megszűnt. Nagyon professzionális és kedves kiszolgálás!',
+		name: 'Éva'
 	},
 	{
-		title: 'Unforgettable weekend',
-		text: 'Clients can\'t stop praising our beautiful websites demo. The organization and amazing food-conference has everyone talking.',
-		name: 'Andrea Sanchez'
+		title: 'Csak ajánlani tudom',
+		text: 'A kismama masszázs valódi megváltás volt nekem a terhességem alatt. Óriási segítség volt a hátfájás és a duzzanatok ellen. Nyugodt, kellemes környezet és gondoskodó szakemberek.',
+		name: 'Adrienn'
 	},
 	{
-		title: 'Unforgettable weekend',
-		text: 'Clients can\'t stop praising our beautiful websites demo. The organization and amazing food-conference has everyone talking.',
-		name: 'Gabriela Sanchez'
+		title: 'Rendszeresen járok vissza',
+		text: 'Már több mint egy éve rendszeres vendég vagyok. A masszázs mindig személyre szabott, és minden alkalommal új erőre kapok. A bérletet is megvettem, mert megéri!',
+		name: 'Péter'
 	},
 	{
-		title: 'Unforgettable weekend',
-		text: 'Clients can\'t stop praising our beautiful websites demo. The organization and amazing food-conference has everyone talking.',
-		name: 'Ryan Park'
+		title: 'Professzionális szolgáltatás',
+		text: 'A nyirokmasszázs hatására jelentősen csökkentek a duzzanataim. A masszőr szakértelme és a kellemes légkör miatt mindig szívesen járok ide. Mindenkinek ajánlom!',
+		name: 'Katalin'
 	}
 ]
 
@@ -57,24 +94,24 @@ const placeholderAvatars = [
 
 const faqs = [
 	{
-		question: 'How can I get started?',
-		answer: 'Simply reach out to our team, provide us with your health and wellness goals, and we\'ll efficiently develop a plan that transforms aspirations into success.'
+		question: 'Hogyan foglalhatok időpontot?',
+		answer: 'Foglalhat online rendszerünkön keresztül, vagy telefonon a +36 30 123 4567-es számon. Az online foglalás 0-24 órában elérhető és azonnal visszaigazolást kap.'
 	},
 	{
-		question: 'How can I handle guest invitations?',
-		answer: 'Our comprehensive online guest management system features a user-friendly "Invites" section that allows you to effortlessly manage and oversee your guest list, offering complete convenience and control.'
+		question: 'Mennyi időt vegyek ki egy masszázsra?',
+		answer: 'A klasszikus masszázs 60 percet vesz igénybe, de van 90 perces opció is a teljes testkezelésre. Kérjük, érkezzen 5-10 perccel korábban az első alkalomnál.'
 	},
 	{
-		question: 'Am I able to reschedule my appointment?',
-		answer: 'Contact us and we will make every effort to accommodate your request!'
+		question: 'Át tudom időzíteni a foglalt időpontomat?',
+		answer: 'Természetesen! Kérjük, jelezze legalább 24 órával korábban, hogy új időpontot tudjunk biztosítani. Telefonon vagy online is módosíthatja foglalását.'
 	},
 	{
-		question: 'How does the billing process work?',
-		answer: 'We kindly request a 50% initial payment and the remaining 50% payment to be settled 24 hours before your scheduled session, in order to ensure the smooth operation of your health and wellness journey.'
+		question: 'Milyen gyakran érdemes masszázsra járni?',
+		answer: 'Általános közérzet javításhoz hetente vagy kéthetente, míg speciális problémák kezelésére ajánlott gyakoribb látogatás. Masszőrünk személyre szabott javaslatot ad az első konzultáció alkalmával.'
 	},
 	{
-		question: 'Can I receive an invoice for my purchase?',
-		answer: 'Absolutely! Feel free to reach out to our support team at any time with your order ID to seek assistance.'
+		question: 'Mire figyeljek a masszázs előtt?',
+		answer: 'Ne egyen közvetlenül kezelés előtt, és közölje, ha van egészségügyi problémája, terhes, vagy gyógyszert szed. Kényelmes ruhában érkezzen, zuhanyzási lehetőség biztosított.'
 	}
 ]
 
@@ -117,7 +154,7 @@ const locations = [
 			</div>
 
 			<!-- Heading -->
-			<h1 class="font-serif font-medium leading-tight mb-8 text-white max-w-5xl" style="font-size: 70px;">
+			<h1 class="font-serif font-medium leading-tight mb-8 text-white max-w-5xl text-5xl md:text-6xl lg:text-7xl">
 				Harmónia a testnek,<br />nyugalom a léleknek
 			</h1>
 
@@ -127,25 +164,25 @@ const locations = [
 			</p>
 
 			<!-- CTA Button -->
-			<a class="inline-flex items-center gap-3 bg-accent hover:bg-accent/90 text-foreground font-semibold text-base md:text-lg px-10 py-4 rounded-full transition-all duration-300 hover:scale-105 shadow-xl" href="#locations">
+			<a class="btn-primary text-base px-8 py-3 !bg-white !text-foreground" href="#locations">
 				Foglalás megkezdése
 			</a>
 		</div>
 	</main>
 
 	<!-- About Section -->
-	<section id="services" class="bg-accent/30 dark:bg-foreground-dark/5 py-24 md:py-32">
+	<section id="services" class="bg-accent/30 py-24 md:py-32">
 		<div class="app-container">
 			<div class="text-center mb-16">
-				<h2 class="font-serif !text-5xl md:text-6xl font-medium mb-20" style="color: #467f6c;">
-					Szolgálatatások
+				<h2 class="font-serif !text-5xl md:text-6xl font-medium mb-20 text-brand">
+					Szolgáltatások
 				</h2>
 			</div>
 			<div class="flex flex-col gap-8 max-w-7xl mx-auto">
 				<!-- Row 1 -->
 				<div class="flex flex-col md:flex-row gap-8">
 					{services.slice(0, 2).map((service) => (
-						<div class="flex-1 text-center bg-white/50 dark:bg-white rounded-2xl p-8">
+						<div class="flex-1 text-center bg-white/50 rounded-2xl p-8">
 							<div class="w-20 h-20 mx-auto mb-6">
 								<img
 									src={service.icon}
@@ -153,11 +190,14 @@ const locations = [
 									class="w-full h-full object-contain"
 								/>
 							</div>
-							<h3 class="font-serif font-medium mb-4" style="color: #467f6c; font-size: 24px;">
+							<h3 class="font-serif font-medium mb-4 text-2xl text-brand">
 								{service.name}
 							</h3>
-							<p class="text-base md:text-lg opacity-80 leading-relaxed max-w-xl mx-auto">
+							<p class="text-base md:text-lg opacity-80 leading-relaxed max-w-xl mx-auto mb-4">
 								{service.description}
+							</p>
+							<p class="text-lg font-semibold text-brand">
+								{service.price}
 							</p>
 						</div>
 					))}
@@ -165,28 +205,161 @@ const locations = [
 				<!-- Row 2 -->
 				<div class="flex flex-col md:flex-row gap-8">
 					{services.slice(2, 4).map((service) => (
-						<div class="flex-1 text-center bg-white/50 dark:bg-white rounded-2xl p-8">
-							<div class="w-24 h-24 mx-auto mb-6">
+						<div class="flex-1 text-center bg-white/50 rounded-2xl p-8">
+							<div class="w-20 h-20 mx-auto mb-6">
 								<img
 									src={service.icon}
 									alt={service.name}
 									class="w-full h-full object-contain"
 								/>
 							</div>
-							<h3 class="font-serif font-medium mb-4" style="color: #467f6c; font-size: 24px;">
+							<h3 class="font-serif font-medium mb-4 text-2xl text-brand">
 								{service.name}
 							</h3>
-							<p class="text-base md:text-lg opacity-80 leading-relaxed max-w-xl mx-auto">
+							<p class="text-base md:text-lg opacity-80 leading-relaxed max-w-xl mx-auto mb-4">
 								{service.description}
+							</p>
+							<p class="text-lg font-semibold text-brand">
+								{service.price}
 							</p>
 						</div>
 					))}
 				</div>
 			</div>
 			<div class="text-center mt-12">
-				<a class="inline-flex items-center gap-3 bg-accent hover:bg-accent/90 text-foreground font-semibold text-base px-8 py-3 rounded-full transition-all duration-300 hover:scale-105" href="https://evergreen-massage.salonic.hu" target="_blank">
+				<a class="btn-primary text-base px-8 py-3 mx-auto" href="https://evergreen-massage.salonic.hu" target="_blank">
 					Időpont foglalása
 				</a>
+			</div>
+		</div>
+	</section>
+
+	<!-- Team Section -->
+	<section class="app-container py-24 md:py-32">
+		<div class="text-center mb-16">
+			<h2 class="font-serif text-5xl md:text-6xl font-medium mb-6 text-brand">
+				Munkatársaink
+			</h2>
+			<p class="text-lg md:text-xl font-light opacity-80 leading-relaxed max-w-3xl mx-auto">
+				Tapasztalt masszázsterapistáink minden vendéget személyre szabott figyelemmel kezelnek
+			</p>
+		</div>
+		<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 max-w-7xl mx-auto">
+			{teamMembers.map((member) => (
+				<div class="flex flex-col items-center text-center">
+					<div class="w-40 h-40 rounded-full overflow-hidden mb-4 border-4 border-secondary/30">
+						<img
+							src={member.image}
+							alt={member.name}
+							class="w-full h-full object-cover"
+						/>
+					</div>
+					<h3 class="font-serif font-medium text-xl mb-2 text-brand">
+						{member.name}
+					</h3>
+					<p class="text-sm font-semibold text-brand/80 mb-2">
+						{member.specialty}
+					</p>
+					<p class="text-sm opacity-70 leading-relaxed mb-4">
+						{member.description}
+					</p>
+					<a class="btn-secondary text-sm px-4 py-2" href="https://evergreen-massage.salonic.hu" target="_blank">
+						Időpontot kérek
+					</a>
+				</div>
+			))}
+		</div>
+	</section>
+
+	<!-- Separator -->
+	<div class="app-container">
+		<div class="border-t-2 border-secondary"></div>
+	</div>
+
+	<!-- Reviews Section -->
+	<section id="reviews" class="app-container py-24 md:py-32">
+		<div class="flex flex-col lg:flex-row gap-16 items-start">
+			<!-- Left side - Title and Stats -->
+			<div class="lg:w-[40%]">
+				<h2 class="font-serif text-5xl md:text-5xl font-medium mb-12 leading-tight text-brand">
+					Vendégeink mondták rólunk
+				</h2>
+
+				<!-- Stats -->
+				<div class="flex items-center gap-4">
+					<!-- Overlapping avatars -->
+					<div class="flex -space-x-3">
+						{placeholderAvatars.map((avatar, index) => (
+							<img
+								src={avatar}
+								alt={`Customer ${index + 1}`}
+								class="w-14 h-14 rounded-full border-4 border-background object-cover"
+							/>
+						))}
+					</div>
+
+					<!-- Rating text -->
+					<div>
+						<div class="flex gap-0.5 mb-1">
+							{[1, 2, 3, 4, 5].map(() => (
+								<Icon height={20} name="mdi:star" class="text-yellow-500" />
+							))}
+						</div>
+						<p class="text-sm font-semibold text-foreground">
+							4.8 értékelés 1,400+ vendégtől
+						</p>
+					</div>
+				</div>
+			</div>
+
+			<!-- Right side - Reviews Grid -->
+			<div class="lg:w-[60%] grid md:grid-cols-2 gap-6">
+				{reviews.map((review) => (
+					<div class="bg-tertiary/10 rounded-2xl p-8 border border-secondary/20">
+						<h3 class="font-serif text-xl font-medium mb-4 text-foreground">
+							{review.title}
+						</h3>
+						<p class="text-base opacity-80 leading-relaxed mb-6">
+							{review.text}
+						</p>
+						<div class="flex gap-0.5 mb-3">
+							{[1, 2, 3, 4, 5].map(() => (
+								<Icon height={18} name="mdi:star" class="text-yellow-500" />
+							))}
+						</div>
+						<p class="font-semibold text-foreground">
+							{review.name}
+						</p>
+					</div>
+				))}
+			</div>
+		</div>
+	</section>
+
+	<!-- FAQ Section -->
+	<section class="app-container py-24">
+		<div class="rounded-3xl bg-accent/30 px-8 md:px-12 py-12 md:py-16">
+			<div class="flex flex-col lg:flex-row gap-8 lg:gap-x-16 items-start">
+				<!-- Left side - Title -->
+				<div class="w-full lg:w-auto" style="flex-basis: 45%;">
+					<h2 class="font-serif text-5xl md:text-5xl font-medium leading-tight text-brand">
+						Gyakran ismételt kérdések
+					</h2>
+				</div>
+
+				<!-- Right side - FAQ Grid -->
+				<div class="w-full lg:w-auto grid md:grid-cols-2 gap-8" style="flex-basis: 66.6%;">
+					{faqs.map((faq) => (
+						<div>
+							<h3 class="font-serif text-xl font-medium mb-3 text-brand">
+								{faq.question}
+							</h3>
+							<p class="text-base opacity-80 leading-relaxed">
+								{faq.answer}
+							</p>
+						</div>
+					))}
+				</div>
 			</div>
 		</div>
 	</section>
@@ -196,14 +369,14 @@ const locations = [
 		<div class="flex flex-col lg:flex-row gap-16 items-center">
 			<!-- Left side - Content -->
 			<div class="lg:w-1/2">
-				<h2 class="font-serif !text-4xl md:text-5xl font-medium mb-6 leading-tight" style="color: #467f6c;">
+				<h2 class="font-serif !text-4xl md:text-5xl font-medium mb-6 leading-tight text-brand">
 					Vásároljon bérletet, hogy biztos helye legyen nálunk!
 				</h2>
 				<p class="text-lg md:text-xl font-light opacity-80 leading-relaxed mb-8">
 					Miért várna hetekig egy szabad időpontra, amikor garantálhatja magának a rendszeres pihenést?<br />
 					Bérletünkkel nem csak időt spórol, hanem pénzt is!
 				</p>
-				<a class="inline-flex items-center gap-3 bg-[#467f6c] hover:bg-[#467f6c]/90 text-white font-semibold text-base md:text-lg px-10 py-4 rounded-full transition-all duration-300 hover:scale-105" href="https://evergreen-massage.salonic.hu" target="_blank">
+				<a class="btn-primary text-base px-8 py-3" href="https://evergreen-massage.salonic.hu" target="_blank">
 					Bérlet vásárlása
 				</a>
 			</div>
@@ -228,91 +401,50 @@ const locations = [
 		</div>
 	</section>
 
-	<!-- Reviews Section -->
-	<section id="reviews" class="app-container py-24 md:py-32">
-		<div class="flex flex-col lg:flex-row gap-16 items-start">
-			<!-- Left side - Title and Stats -->
-			<div class="lg:w-[40%]">
-				<h2 class="font-serif text-5xl md:text-5xl font-medium mb-12 leading-tight" style="color: #467f6c;">
-					Vendégeink mondták rólunk
-				</h2>
+	<!-- Separator -->
+	<div class="app-container">
+		<div class="border-t-2 border-secondary"></div>
+	</div>
 
-				<!-- Stats -->
-				<div class="flex items-center gap-4">
-					<!-- Overlapping avatars -->
-					<div class="flex -space-x-3">
-						{placeholderAvatars.map((avatar, index) => (
-							<img
-								src={avatar}
-								alt={`Customer ${index + 1}`}
-								class="w-14 h-14 rounded-full border-4 border-background dark:border-background-dark object-cover"
-							/>
-						))}
-					</div>
+	<!-- Locations Section -->
+	<section id="locations" class="w-full py-24 md:py-32">
+		<h2 class="font-serif text-5xl md:text-5xl font-medium mb-6 text-center text-brand">
+			Helyszíneink
+		</h2>
+		<p class="text-lg md:text-xl text-center font-light opacity-80 leading-relaxed mb-16 max-w-3xl mx-auto">
+			Két helyszínen várjuk Önt Budapesten, ahol nyugodt környezetben élvezheti szolgáltatásainkat.
+		</p>
 
-					<!-- Rating text -->
-					<div>
-						<div class="flex gap-0.5 mb-1">
-							{[1, 2, 3, 4, 5].map(() => (
-								<Icon height={20} name="mdi:star" class="text-yellow-500" />
-							))}
-						</div>
-						<p class="text-sm font-semibold text-foreground dark:text-foreground-dark">
-							4.8 értékelés 1,400+ vendégtől
-						</p>
-					</div>
-				</div>
-			</div>
+		<div class="flex flex-col md:flex-row w-full max-w-7xl mx-auto relative">
+			{locations.map((location, index) => (
+				<div class={`w-full md:w-1/2 flex flex-col items-center justify-center py-12 ${index === 0 ? 'md:border-r md:border-gray-200' : ''}`}>
+					<!-- Circular Map Container -->
+					<div
+						id={`map-${index}`}
+						class="w-80 h-80 rounded-full overflow-hidden mb-14 outline outline-32 outline-[#467f6c]/20"
+						data-lat={location.coordinates.lat}
+						data-lng={location.coordinates.lng}
+					></div>
 
-			<!-- Right side - Reviews Grid -->
-			<div class="lg:w-[60%] grid md:grid-cols-2 gap-6">
-				{reviews.map((review) => (
-					<div class="bg-tertiary/10 dark:bg-foreground-dark/5 rounded-2xl p-8 border border-secondary/20 dark:border-foreground-dark/10">
-						<h3 class="font-serif text-xl font-medium mb-4 text-foreground dark:text-foreground-dark">
-							{review.title}
+					<!-- Name and Address below circle -->
+					<div class="text-center">
+						<h3 class="font-serif font-medium mb-2 text-2xl text-brand">
+							{location.name}
 						</h3>
-						<p class="text-base opacity-80 leading-relaxed mb-6">
-							{review.text}
-						</p>
-						<div class="flex gap-0.5 mb-3">
-							{[1, 2, 3, 4, 5].map(() => (
-								<Icon height={18} name="mdi:star" class="text-yellow-500" />
-							))}
+						<p class="text-lg opacity-80 mb-4">{location.address}</p>
+						<div class="flex flex-col gap-3 items-center">
+							<a class="btn-primary text-base px-8 py-3" href={`tel:${location.phone}`}>
+								<Icon height={20} name="mdi:phone" />
+								{location.phone}
+							</a>
+							<a class="btn-secondary text-base px-8 py-3" href="https://evergreen-massage.salonic.hu" target="_blank">
+								<Icon height={20} name="mdi:calendar-clock" />
+								Online foglalás
+							</a>
 						</div>
-						<p class="font-semibold text-foreground dark:text-foreground-dark">
-							{review.name}
-						</p>
 					</div>
-				))}
-			</div>
-		</div>
-	</section>
-
-	<!-- FAQ Section -->
-	<section class="app-container py-24">
-		<div class="rounded-3xl bg-accent/30 px-8 md:px-12 py-12 md:py-16">
-			<div class="flex flex-col lg:flex-row gap-8 lg:gap-x-16 items-start">
-				<!-- Left side - Title -->
-				<div class="w-full lg:w-auto" style="flex-basis: 45%;">
-					<h2 class="font-serif text-5xl md:text-5xl font-medium leading-tight" style="color: #467f6c;">
-						Gyakran ismételt kérdése
-					</h2>
 				</div>
-
-				<!-- Right side - FAQ Grid -->
-				<div class="w-full lg:w-auto grid md:grid-cols-2 gap-8" style="flex-basis: 66.6%;">
-					{faqs.map((faq) => (
-						<div>
-							<h3 class="font-serif text-xl font-medium mb-3" style="color: #467f6c;">
-								{faq.question}
-							</h3>
-							<p class="text-base opacity-80 leading-relaxed">
-								{faq.answer}
-							</p>
-						</div>
-					))}
-				</div>
-			</div>
+			))}
 		</div>
 	</section>
 
@@ -346,52 +478,10 @@ const locations = [
 					</div>
 				</div>
 
-				<a class="inline-flex items-center gap-3 bg-[#467f6c] hover:bg-[#467f6c]/90 text-white font-semibold text-base md:text-lg px-10 py-4 rounded-full transition-all duration-300 hover:scale-105" href="https://evergreen-massage.salonic.hu" target="_blank">
+				<a class="btn-primary text-base px-8 py-3 !bg-white !text-foreground" href="https://evergreen-massage.salonic.hu" target="_blank">
 					Foglalás indítása
 				</a>
 			</div>
-		</div>
-	</section>
-
-	<!-- Locations Section -->
-	<section id="locations" class="w-full py-24 md:py-32">
-		<h2 class="font-serif text-5xl md:text-5xl font-medium mb-6 text-center" style="color: #467f6c;">
-			Helyszíneink
-		</h2>
-		<p class="text-lg md:text-xl text-center font-light opacity-80 leading-relaxed mb-16 max-w-3xl mx-auto">
-			Két helyszínen várjuk Önt Budapesten, ahol nyugodt környezetben élvezheti szolgáltatásainkat.
-		</p>
-
-		<div class="flex flex-col md:flex-row w-full max-w-7xl mx-auto relative">
-			{locations.map((location, index) => (
-				<div class={`w-full md:w-1/2 flex flex-col items-center justify-center py-12 ${index === 0 ? 'md:border-r md:border-gray-200' : ''}`}>
-					<!-- Circular Map Container -->
-					<div
-						id={`map-${index}`}
-						class="w-80 h-80 rounded-full overflow-hidden mb-14 outline outline-32 outline-[#467f6c]/20"
-						data-lat={location.coordinates.lat}
-						data-lng={location.coordinates.lng}
-					></div>
-
-					<!-- Name and Address below circle -->
-					<div class="text-center">
-						<h3 class="font-serif !font-xl mb-2" style="color: #467f6c; font-size: 24px;">
-							{location.name}
-						</h3>
-						<p class="text-lg opacity-80 mb-4">{location.address}</p>
-						<div class="flex flex-col gap-3 items-center">
-							<a class="btn-primary text-base px-8 py-3" href={`tel:${location.phone}`}>
-								<Icon height={20} name="mdi:phone" />
-								{location.phone}
-							</a>
-							<a class="btn-secondary text-base px-8 py-3" href="https://evergreen-massage.salonic.hu" target="_blank">
-								<Icon height={20} name="mdi:calendar-clock" />
-								Online foglalás
-							</a>
-						</div>
-					</div>
-				</div>
-			))}
 		</div>
 	</section>
 </BaseLayout>
