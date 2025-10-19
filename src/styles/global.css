@@ -4,15 +4,18 @@
 @custom-variant dark (&:is(.dark *));
 
 @theme {
-	--font-sans: 'Inter Variable', sans-serif;
-	--font-mono: 'JetBrains Mono Variable', monospace;
+	--font-sans: 'Nunito', sans-serif;
+	--font-serif: 'Playfair Display', serif;
 
-	--color-foreground: #0c0c0c;
-	--color-foreground-dark: #fafafa;
-	--color-background: #ffffff;
-	--color-background-dark: #2b2b2b;
-	--color-primary: #0784b5;
-	--color-primary-dark: #9bd4e4;
+	--color-foreground: #251b04;
+	--color-foreground-dark: #fafaf9;
+	--color-background: #fafaf9;
+	--color-background-dark: #251b04;
+	--color-primary: #38c8c0;
+	--color-primary-dark: #38c8c0;
+	--color-secondary: #c4d5cf;
+	--color-tertiary: #dcebe6;
+	--color-accent: #dbd9bd;
 }
 
 html {

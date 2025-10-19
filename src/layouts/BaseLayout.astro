@@ -11,12 +11,16 @@ interface Props {
 
 const { title, description } = Astro.props
 
-import '@fontsource-variable/inter'
-import '@fontsource-variable/jetbrains-mono'
+import '@fontsource/playfair-display/400.css'
+import '@fontsource/playfair-display/700.css'
+import '@fontsource/nunito/300.css'
+import '@fontsource/nunito/400.css'
+import '@fontsource/nunito/600.css'
+import '@fontsource/nunito/700.css'
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang="hu">
 	<head>
 		<BaseHead
 			title={title || SITE_TITLE}
@@ -24,7 +28,7 @@ import '@fontsource-variable/jetbrains-mono'
 		/>
 	</head>
 	<body
-		class="text-foreground bg-background font-light dark:text-foreground-dark dark:bg-background-dark transition-colors"
+		class="font-sans text-foreground bg-background font-light transition-colors"
 	>
 		<Navbar title={SITE_TITLE} />
 		<slot />
